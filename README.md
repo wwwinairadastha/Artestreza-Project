@@ -1,48 +1,80 @@
 # Artestreza-Project
 
 ## ᯓ★ Project Overview
-Project ini merupakan pembuatan website berbasis PaaS (Pemrograman Aplikasi dan Sistem) yang bertujuan untuk mempromosikan berbagai jasa desain secara online.
+Project ini merupakan pembuatan website berbasis PaaS (Pemrograman Aplikasi dan Sistem) yang bertujuan untuk mempromosikan berbagai jasa desain secara online seperti Desain Grafis, Poster, Staterpack Elemen, Ilustrasi dan berbagai jenis desain lainnya.
 
 Website ini dirancang sebagai media digital untuk memperkenalkan layanan desain kepada masyarakat luas, sekaligus menampilkan portofolio karya sebagai daya tarik utama.
 
 ---
 
 ## ᯓ★ Tujuan Project
-- Mempromosikan jasa desain (grafis, logo, poster, media sosial)  
+- Mempromosikan berbagai jasa desain  
 - Menyediakan informasi layanan secara online  
-- Menampilkan portofolio hasil karya  
+- Menampilkan portofolio hasil karya para artist   
 - Melatih kemampuan dalam perancangan dan pengembangan website  
 
 ---
 
-## ᯓ★ Konsep & Desain
-- Color Palette: Cool Tone (biru, ungu, dan sejenisnya)  
-- Tampilan: Clean, modern, dan user-friendly  
-- Fokus: visual yang menarik dan mudah dipahami  
+## ᯓ★ Tech Stack
+Teknologi yang digunakan:
+### Frontend
+- HTML
+- CSS
+- Javascript
+### Backend
+- PHP
+### Database
+- MySQL
+### Development Tools
+- VS Code
+### Environment / Server
+- Debian
+- Proxmox VE
+
+---
+
+## ᯓ★ Fitur Website
+
+### User Features
+- Sign Up akun baru
+- Log In user/customer
+- Profil user
+
+### Artist Features
+- Registrasi artist/designer
+- Profil artist
+
+### Website Features
+- Landing Page
+  Menampilkan halaman yang menunjukkan maskot kami serta login/ sign up button
+- About Us
+  Menampilkan penjelasan singkat tentang website kami 
+- Service
+  Menampilkan jasa apa saja yang tersedia dan akan mengarah ke halaman yang menampilkan para artist/ designer yang melayani jasa tersebut. 
+- Featured
+  Menampilkan akun artist serta portofolio secara sekilas. Untuk melihat lebih detail dapat membuka salah satu akun tersebut. Sehingga tujuan fitur ini lebih mengarah seperti galeri portofolio untuk semua akun artist.  
 
 ---
 
 ## ᯓ★ Struktur Website
 
 ### 1. Landing Page
-- Hero section dengan headline jasa desain  
-- Call-to-action (contoh: "Lihat Portofolio", "Pesan Sekarang")  
-- Highlight layanan utama  
+- Hero section dengan headline WELCOME  
+- Navbar yang berada di samping kiri dengan logo yang terletak di atasnya
+- Scrolling service highlight  
 
 ### 2. About Us
 - Penjelasan singkat tentang tim  
 - Tujuan dibuatnya website  
 
-### 3. Jasa Design
+### 3. Service
 Menampilkan layanan seperti:
 - Desain grafis  
-- Logo  
-- Poster  
-- Konten media sosial  
-
+- Ilustrasi 
+- Staterpack elemen  
 Disertai deskripsi singkat tiap layanan.
 
-### 4. Portofolio
+### 4. Featured
 - Menampilkan contoh hasil desain  
 - Grid layout (galeri)  
 - Fokus pada visual karya  
@@ -53,24 +85,36 @@ Disertai deskripsi singkat tiap layanan.
 
 ---
 
-## ᯓ★ Gambaran Tampilan (UI Preview - Deskripsi)
-Walaupun tidak tersedia screenshot, berikut gambaran tampilan website:
-
-- Navbar di bagian atas (Home, About, Services, Portfolio)  
-- Hero section dengan background cool tone + teks promosi  
-- Section layanan dengan card layout  
-- Portofolio berupa grid gambar  
-- Footer sederhana di bagian bawah  
+## ᯓ★ Alur Sistem
+1. Sistem memuat website
+2. User menekan opsi jasa pada bar navigasi
+3. Sistem mengarahkan user ke halaman jasa
+4. User memilih kategori jasa yang tersedia
+5. a. Jika user belum login maka user diarahkan ke halaman login
+   b. JIka sudah, maka user akan diarahkan ke halaman pemesanan
+6. User mengisi dan mengirim informasi pemesanan
+7. Sistem memproses pesanan 
 
 ---
 
-## ᯓ★ Tech Stack (Perkiraan)
-Karena project sudah tidak tersedia, berikut teknologi yang kemungkinan digunakan:
+## ᯓ★ Struktur Database
+Database dirancang untuk:
+- Data admin
+- Data user artist
+- Data customer
+- Informasi profil artist/customer
+- Data pemesanan
+  
+---
 
-- HTML → struktur halaman  
-- CSS → styling & layout  
-- JavaScript → interaktivitas dasar  
-- (Opsional) Framework sederhana jika digunakan saat pembelajaran  
+## ᯓ★ UI Concept
+### Color Palette:
+Cool tone
+
+### Desain Tampilan:
+- Clean layout
+- Modern style
+- User-friendly navigation
 
 ---
 
