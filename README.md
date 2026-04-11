@@ -246,6 +246,9 @@ Selain sebagai media promosi, project ini juga merupakan bagian dari tugas jurus
 * Dokumentasi tetap penting walaupun project hilang
 
 ---
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b1c4a,100:5a3e36&height=2&section=footer"/>
+</p>
 
 <p align="center">
   <sub>✦</sub><br/>
