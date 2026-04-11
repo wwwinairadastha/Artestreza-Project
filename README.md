@@ -230,6 +230,12 @@ Selain sebagai media promosi, project ini juga merupakan bagian dari tugas jurus
   Source code dan website tidak tersedia (lost project)
 </p>
 
+<p align="center">
+  <sub>some glimpses ✦</sub><br/><br/>
+  <img align="center" src="/img/img1.png" width="75%" /><br/><br/>
+  <img align="center" src="/img/img2.png" width="75%" /><br/><br/>
+</p>
+
 ---
 
 ## ✦ Insight yang Didapat
