@@ -37,7 +37,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2c5364,100:0f2027&height=2&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b1c4a,100:5a3e36&height=2&section=footer"/>
 </p>
 
 ---
